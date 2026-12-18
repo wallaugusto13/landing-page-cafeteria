@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Serrano — Café especial mineiro</title>
+  <meta name="description" content="Landing page fictícia de uma cafeteria, feita como projeto de portfólio.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <nav class="container nav">
+      <a href="#" class="logo">Café <span>Serrano</span></a>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <ul class="menu">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#depoimentos">Clientes</a></li>
+        <li><a href="#contato" class="btn btn-pequeno">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-conteudo">
+        <h1>Café especial, torrado aqui do lado.</h1>
+        <p>Grãos selecionados do sul de Minas, torra artesanal e um espaço feito para você ficar.</p>
+        <div class="hero-botoes">
+          <a href="#cardapio" class="btn">Ver cardápio</a>
+          <a href="#contato" class="btn btn-contorno">Fazer pedido</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao container">
+      <h2>Por que o Café Serrano?</h2>
+      <div class="grade-3">
+        <article class="cartao">
+          <div class="icone">☕</div>
+          <h3>Torra própria</h3>
+          <p>Torramos em pequenos lotes toda semana para garantir frescor e aroma.</p>
+        </article>
+        <article class="cartao">
+          <div class="icone">🌱</div>
+          <h3>Origem rastreada</h3>
+          <p>Compramos direto de produtores familiares e pagamos preço justo.</p>
+        </article>
+        <article class="cartao">
+          <div class="icone">📶</div>
+          <h3>Espaço para trabalhar</h3>
+          <p>Wi-Fi rápido, tomadas em todas as mesas e silêncio pela manhã.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="cardapio" class="secao secao-escura">
+      <div class="container">
+        <h2>Cardápio</h2>
+        <div class="filtros" role="tablist">
+          <button class="filtro ativo" data-categoria="todos">Todos</button>
+          <button class="filtro" data-categoria="cafe">Cafés</button>
+          <button class="filtro" data-categoria="comida">Para comer</button>
+        </div>
+        <ul class="cardapio" id="lista-cardapio"></ul>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="secao container">
+      <h2>O que dizem por aí</h2>
+      <p class="aviso">Depoimentos ilustrativos — esta é uma cafeteria fictícia criada para portfólio.</p>
+      <div class="grade-2">
+        <blockquote class="cartao">“Melhor coado da região. Virei cliente fixo.”<cite>— Cliente ilustrativo</cite></blockquote>
+        <blockquote class="cartao">“Ambiente tranquilo para estudar e o pão de queijo é ótimo.”<cite>— Cliente ilustrativo</cite></blockquote>
+      </div>
+    </section>
+
+    <section id="contato" class="secao secao-escura">
+      <div class="container contato">
+        <div>
+          <h2>Fale com a gente</h2>
+          <p>Encomendas, eventos ou parcerias: mande uma mensagem.</p>
+        </div>
+        <form id="form-contato" novalidate>
+          <label>Nome
+            <input type="text" name="nome" required>
+          </label>
+          <label>E-mail
+            <input type="email" name="email" required>
+          </label>
+          <label>Mensagem
+            <textarea name="mensagem" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn">Enviar</button>
+          <p class="retorno" id="retorno" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Café Serrano é um projeto fictício de portfólio. Feito com HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
